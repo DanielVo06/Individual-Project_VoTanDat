@@ -1,0 +1,15 @@
+view.FrameNhanVien
+view.FrameNhanVien$14
+view.FrameNhanVien$10
+view.FrameNhanVien$11
+view.FrameNhanVien$12
+view.FrameNhanVien$13
+view.FrameNhanVien$1
+view.FrameNhanVien$2
+view.FrameNhanVien$3
+view.FrameNhanVien$4
+view.FrameNhanVien$5
+view.FrameNhanVien$6
+view.FrameNhanVien$7
+view.FrameNhanVien$8
+view.FrameNhanVien$9
